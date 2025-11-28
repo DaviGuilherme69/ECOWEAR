@@ -1,0 +1,175 @@
+* {
+  scrollbar-width: none;
+}
+
+body {
+    padding: 0%;
+    margin: 0%;
+    background-color: #282828;
+    color: #d3ffc5;
+  }
+  
+.maintitle {
+  font-size: 4rem;
+  margin-bottom: 0;
+}
+
+.mainsubtitle {
+  font-size: 2rem;
+}
+
+  header a{
+    color:rgb(255, 255, 255);
+    text-decoration: none;
+    font-family:sans-serif;
+    padding: 5px;
+    border-radius: 500px;
+    font-size: 20px;
+    transition: 0.3s ease;
+  }
+  
+  header a:hover {
+    text-decoration: none;
+    color:#0A2B0C;
+    background: linear-gradient(45deg, #ffffff, #ffffff, #ffffff, #8fff93, #56ff5c, #c7ffb6, #ffffff, #ffffff);
+    background-size: 400% 400%;
+    animation: degrade 3s linear infinite alternate;
+    font-family:sans-serif;
+    padding: 8px;
+  }
+
+
+
+  .loginarea {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    list-style: none;
+    margin: 0%;
+    padding: 0%;
+   }
+ 
+   .loginarea a {
+     margin: 2px;
+   }
+ 
+
+  nav {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  body p {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+  
+  
+  header {
+    background-color:#0A2B0C;
+    text-align: center;
+    padding: auto;
+    padding-top: 1%;
+    padding-bottom: 1%;
+    color: #ffffff;
+    grid-column-start: 1;
+    grid-column-end: 3;
+  }
+  
+.akronim-regular {
+  font-family: "Akronim", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+  .titulo {
+    font-size: 500%;
+    font-family: "Akronim", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    text-transform: uppercase;
+    background: linear-gradient(45deg, #ffffff, #ffffff, #ffffff, #8fff93, #56ff5c, #c7ffb6, #ffffff, #ffffff);
+    background-size: 400% 400%;
+    animation: degrade 5s linear infinite alternate;
+    -webkit-background-clip: text;
+    background-clip: text;;
+    -webkit-text-fill-color: transparent;
+  }
+
+  @keyframes degrade {
+    0%{
+    background-position: 0% 50%;
+  }
+
+    100%{
+    background-position: 100% 50%;
+  }
+  }
+
+  .merienda {
+    font-family: "Merienda", cursive;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+}
+  
+  .slogan {
+    margin: 0%;
+    font-family: sans-serif;
+    padding: 0%;
+    font-family: "Merienda", cursive;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    text-transform: uppercase;
+    background: linear-gradient(45deg, #ffffff, #ffffff, #ffffff, #8fff93, #56ff5c, #c7ffb6, #ffffff, #ffffff);
+    background-size: 400% 400%;
+    animation: degrade 5s linear infinite alternate;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  main p {
+    margin: 5%;
+    font-size: 120%;
+  }
+
+
+  footer {
+    background-color: #0A2B0C;
+    padding-top: 5%;
+    padding-bottom: 7%;
+    align-content: center;
+    color: #B6F5A2; 
+    grid-column-start: 1;
+    grid-column-end: 3;
+  }
+
+  footer a {
+    color:#B6F5A2;
+    display: flex;
+    justify-content: center;
+    font-family: sans-serif;
+  }
+
+  footer a:hover {
+    color: #ffffff;
+    font-family: sans-serif;
+
+  }
+
+.copy {
+  margin-top: 0%;
+  text-align: center;
+}
+
+
+
+#container {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto 10vh;
+  
+}
